@@ -1,0 +1,10 @@
+graph TD
+    A(Início do Processo) --> B[Geração da População Inicial\nCromossomos Aleatórios + Base FIFO]
+    B --> C{Convergência Atingida?\nEstagnação em X Gerações}
+    C -->|Sim| D[Exportação da Sequência Ótima\nMenor Makespan]
+    C -->|Não| E[Avaliação Genética\nCálculo de Aptidão Integrada AG+ML]
+    E --> F[Seleção por Torneio\nAplicação de Elitismo]
+    F --> G[Cruzamento PMX\nPartially Matched Crossover]
+    G --> H[Mutação Swap\nTroca de Alelos]
+    H --> I[Nova Geração Populacional]
+    I --> C

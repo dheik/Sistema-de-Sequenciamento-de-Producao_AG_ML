@@ -1,0 +1,9 @@
+graph TD
+    A[(Base de Dados\nPlanta Produtiva - SAP)] -->|Processamento ETL| B[Módulo ETL e Higienização\n- Padronização Lexical\n- Higienização de Números de Série\n- Inferência Temporal]
+    B --> C[(Banco de Dados\nRelacional - SQLite)]
+    C --> D[Motor Principal\nAPI RESTful FastAPI\nAssíncrono via Uvicorn]
+    D <-->|Predições Probabilísticas| E(Inteligência Artificial\nMódulo Random Forest)
+    D <-->|Otimização de Sequência| F(Algoritmo Genético\nPermutation Flow Shop)
+    D --> G{Interface Frontend\nPainel Inteligente - React}
+    G --> H[Matriz Produtiva e Status]
+    G --> I[Gráficos e KPIs de Convergência]

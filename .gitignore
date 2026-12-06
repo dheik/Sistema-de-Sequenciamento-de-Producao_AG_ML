@@ -1,0 +1,91 @@
+# ==========================================
+# Python / Backend
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# Node.js / Frontend / Scripts auxiliares
+# ==========================================
+node_modules/
+dist-ssr/
+*.local
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# Variáveis de Ambiente e Segredos
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Dados Corporativos / Banco Local / Artefatos ML
+# (Ignorados por confidencialidade e reprodutibilidade)
+# ==========================================
+data/*.xlsx
+data/*.xls
+data/*.csv
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+!data/.gitkeep
+
+backend/ml/model_artifacts/*.pkl
+backend/ml/model_artifacts/*.joblib
+backend/ml/model_artifacts/*.csv
+backend/ml/model_artifacts/*.json
+!backend/ml/model_artifacts/.gitkeep
+
+# ==========================================
+# IDEs, Editores e Sistema Operacional
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
